@@ -1,0 +1,18 @@
+Megamp Warranty Desk - notes
+
+What I would add with more time
+1. Real backend: connect the page to the API in proposal.pdf instead of localStorage.
+2. Login and roles, so only approvers can see Approve / Reject.
+3. A note box on each status change (why it was rejected), and a claim history view.
+4. Sorting by date and pagination for large lists.
+5. Add new claim form, CSV export, and date range filter.
+6. Undo for a wrong click (needs the history table first).
+7. Automated tests for the status-change rules.
+
+Design choices
+- Status moves are limited to New -> Inspection -> Approved or Rejected, so a wrong jump is not possible.
+- Summary cards are clickable and also filter the table.
+- Changes are saved in the browser (localStorage) only; "Reset sample data" restores the 15 claims.
+
+AI tools used
+- Claude (Anthropic) was used to help draft the dashboard code and the proposal layout. I reviewed the code and can explain and change it in the interview.
